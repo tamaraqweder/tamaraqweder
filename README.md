@@ -28,6 +28,23 @@ I enjoy building web applications, learning new technologies, and developing pra
 
 ---
 
+---
+
+## ⭐ Featured Repositories
+
+### 📁 Orange Projects
+My individual and team development projects.
+
+[![Orange Projects](https://img.shields.io/badge/View-Orange--Projects-orange?style=for-the-badge&logo=github)](https://github.com/tamaraqweder/Orange-Projects)
+
+### 📚 Orange Tasks
+My programming tasks, exercises, and training repositories.
+
+[![Orange Tasks](https://img.shields.io/badge/View-Orange--Tasks-blue?style=for-the-badge&logo=github)](https://github.com/tamaraqweder/Orange-Tasks)
+
+---
+
+
 ## 📁 01. Main Projects
 
 ### 🚀 CMJ Q – Smart Queue System
