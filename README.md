@@ -6,6 +6,28 @@ I enjoy building web applications, learning new technologies, and developing pra
 
 ---
 
+
+## 🛠️ Technical Skills
+
+**Backend Development**
+- PHP
+- Laravel
+
+**Frontend Development**
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
+
+**Database**
+- MySQL
+
+**Tools**
+- Git
+- GitHub
+
+---
+
 ## 📁 01. Main Projects
 
 ### 🚀 CMJ Q – Smart Queue System
