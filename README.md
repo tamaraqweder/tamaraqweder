@@ -1,115 +1,55 @@
-# 👋 Hi, I'm Tamara
+# 👋 Hi, I'm Tamara Qweder
 
-Junior Full-Stack Developer | Laravel & Web Development
+### Junior Full-Stack Developer | Laravel & Web Development
 
-I enjoy building web applications, learning new technologies, and developing practical solutions through individual and team projects.
+I'm passionate about building web applications, solving problems, and continuously improving my programming skills through individual and collaborative projects.
 
 ---
-
 
 ## 🛠️ Technical Skills
 
 **Backend Development**
-- PHP
-- Laravel
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 
 **Frontend Development**
-- HTML
-- CSS
-- JavaScript
-- Bootstrap
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 **Database**
-- MySQL
 
-**Tools**
-- Git
-- GitHub
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
----
+**Development Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
 ## ⭐ Featured Repositories
 
 ### 📁 Orange Projects
-My individual and team development projects.
 
-[![Orange Projects](https://img.shields.io/badge/View-Orange--Projects-orange?style=for-the-badge&logo=github)](https://github.com/tamaraqweder/Orange-Projects)
+A collection of my individual and team development projects.
+
+[![Orange Projects](https://img.shields.io/badge/Explore-Orange--Projects-orange?style=for-the-badge&logo=github)](https://github.com/tamaraqweder/Orange-Projects)
 
 ### 📚 Orange Tasks
-My programming tasks, exercises, and training repositories.
 
-[![Orange Tasks](https://img.shields.io/badge/View-Orange--Tasks-blue?style=for-the-badge&logo=github)](https://github.com/tamaraqweder/Orange-Tasks)
+A collection of programming exercises, practical tasks, and training projects organized by technology.
 
----
-
-
-## 📁 01. Main Projects
-
-### 🚀 CMJ Q – Smart Queue System
-- [Prototype](https://github.com/tamaraqweder/masterpiece)
-- [Museum Website](https://github.com/tamaraqweder/masterpiece-website)
-- [Admin Dashboard](https://github.com/tamaraqweder/Smart-Queue-Admin-Dashboard)
-
-### 💻 Other Main Projects
-- [Salon Booking System](https://github.com/tamaraqweder/salon-booking-system)
-- [Personal EduTrack](https://github.com/tamaraqweder/personal-edu-track)
-- [Personal Portfolio](https://github.com/tamaraqweder/my-portfoliou)
+[![Orange Tasks](https://img.shields.io/badge/Explore-Orange--Tasks-blue?style=for-the-badge&logo=github)](https://github.com/tamaraqweder/Orange-Tasks)
 
 ---
 
-## 📁 02. Team Projects
+## 📫 Connect With Me
 
-- [NexOra – Coworking Space Management](https://github.com/Orange-Coding-Academy/Co-WorkSpace-Project)
-- [EduTrack](https://github.com/mustafajoudeh/Edu-Track)
-- [DONO](https://github.com/abdullahabodayya-jpg/DONO)
-- [Team-4](https://github.com/mustafajoudeh/Team-4)
-- [One Day Project](https://github.com/abdullahabodayya-jpg/one-day-project)
-
----
-
-## 📁 03. Tasks & Training
-
-### PHP & Laravel
-- [Laravel Tasks](https://github.com/tamaraqweder/Laravel-Tasks)
-- [PHP Tasks](https://github.com/tamaraqweder/php-tasks)
-- [Laravel Quiz](https://github.com/tamaraqweder/laravel-quiz)
-- [API CRUD](https://github.com/tamaraqweder/API-CRUD)
-- [Dashboard OOP](https://github.com/tamaraqweder/dashboard-oop)
-- [PHP Project](https://github.com/tamaraqweder/projec1-php)
-- [Registration System](https://github.com/tamaraqweder/regestraion-system)
-- [Admin](https://github.com/tamaraqweder/admin)
-
-### JavaScript
-- [JavaScript Tasks](https://github.com/tamaraqweder/js_task)
-- [JavaScript Task](https://github.com/tamaraqweder/jaca-script-task)
-- [Local Storage](https://github.com/tamaraqweder/localstorage-task)
-- [DOM Manipulation](https://github.com/tamaraqweder/JS-DOM-Manipulation-Exercise)
-
-### HTML, CSS & Frontend
-- [HTML Tasks](https://github.com/tamaraqweder/html-task)
-- [HTML Task 1](https://github.com/tamaraqweder/html-task-1)
-- [CSS Tasks](https://github.com/tamaraqweder/css-task-)
-- [CSS Flex & Grid](https://github.com/tamaraqweder/css-flex-and-grid)
-- [Position & Z-Index](https://github.com/tamaraqweder/position-and-z-index)
-- [Bootstrap](https://github.com/tamaraqweder/Bootstrap)
-- [Aria Bags](https://github.com/tamaraqweder/Aria-Bags)
-- [Amazon](https://github.com/tamaraqweder/amazon-)
-
-### Database
-- [MySQL Comprehensive Exercise](https://github.com/tamaraqweder/MySQL-Comprehensive-Exercise)
-
-### Cybersecurity
-- [Computer Forensics](https://github.com/tamaraqweder/computer-forensics)
-- [Hping3](https://github.com/tamaraqweder/hping3)
-- [Hping3 DoS Attack](https://github.com/tamaraqweder/hping3-dos-attack)
-
-### Other Training
-- [Academic Management](https://github.com/tamaraqweder/Academic_management)
-- [Academiy](https://github.com/tamaraqweder/Academiy)
-- [Cohort 7 First Repo](https://github.com/tamaraqweder/cohort7-first-repo)
-- [Coursera](https://github.com/tamaraqweder/coursera)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/tamara-qweder-b629ab35a)
 
 ---
 
